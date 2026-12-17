@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11100f" />
+    <meta name="description" content="Music and audio work by Rowan Vale." />
+    <title>Music Portfolio — Rowan Vale</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/audio-portfolio.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-meter" aria-hidden="true"><span></span></div>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Rowan Vale, home">
+        <span class="wordmark-symbol" aria-hidden="true">r.</span>
+        <span>ROWAN VALE <small>INDEPENDENT PRACTICE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">MENU</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="art.html">Art portfolio</a>
+        <a href="music.html" aria-current="page">Music portfolio</a>
+      </nav>
+      <div class="header-note"><span class="status-dot"></span> MUSIC / AUDIO</div>
+    </header>
+
+    <main id="main" class="portfolio-main">
+      <section class="portfolio-section audio-section" aria-labelledby="portfolio-title">
+        <div class="portfolio-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> MUSIC &amp; SOUND</p>
+          <h1 id="portfolio-title">Collected <em>sound.</em></h1>
+          <p>Audio discovered from the music folder.</p>
+        </div>
+
+        <section class="audio-player" id="audio-player" aria-label="Audio player" hidden>
+          <div class="player-track">
+            <p class="player-label mono">NOW PLAYING</p>
+            <h2 id="now-playing-title">Select a track</h2>
+          </div>
+          <div class="player-controls">
+            <button class="player-button" id="play-toggle" type="button" aria-label="Play" disabled>▶</button>
+            <label class="sr-only" for="playback-progress">Playback position</label>
+            <input id="playback-progress" type="range" min="0" max="0" value="0" step="0.1" disabled />
+            <span class="player-time mono"><span id="current-time">0:00</span> / <span id="track-duration">0:00</span></span>
+          </div>
+          <div class="volume-control">
+            <label for="volume-control" class="mono">VOLUME</label>
+            <input id="volume-control" type="range" min="0" max="1" value="1" step="0.01" />
+          </div>
+        </section>
+
+        <ol class="track-list" id="track-list" aria-label="Available audio tracks"></ol>
+        <p class="portfolio-status mono" id="audio-status" role="status" aria-live="polite">Loading audio…</p>
+      </section>
+    </main>
+
+    <footer class="site-footer mono">
+      <a href="index.html" class="footer-mark">RV ✳</a>
+      <span>AN ARCHIVE IN PROGRESS · © 2026 ROWAN VALE</span>
+      <a href="art.html">EXPLORE THE ART PORTFOLIO ↗</a>
+    </footer>
+  </body>
+</html>
